@@ -1,0 +1,44 @@
+---
+title: beligh-tools
+description: Static GitHub Pages site powered by Astro Starlight and Markdown.
+template: splash
+hero:
+  tagline: Simple Markdown site built with Astro Starlight and deployed to GitHub Pages.
+  actions:
+    - text: Getting Started
+      link: /guides/getting-started/
+      icon: right-arrow
+    - text: Read the Blog
+      link: /blog/
+      icon: open-book
+      variant: secondary
+    - text: GitHub
+      link: https://github.com/beligh-tools/beligh-tools.github.io
+      icon: external
+      variant: minimal
+---
+
+import { LinkCard, CardGrid } from '@astrojs/starlight/components';
+
+<CardGrid>
+	<LinkCard
+		title="Getting Started"
+		description="Run the site locally and add new Markdown pages."
+		href="/guides/getting-started/"
+	/>
+	<LinkCard
+		title="Deployment"
+		description="Automatic GitHub Pages deployment with GitHub Actions."
+		href="/guides/deployment/"
+	/>
+	<LinkCard
+		title="Blog"
+		description="Articles and updates about beligh-tools.github.io."
+		href="/blog/"
+	/>
+	<LinkCard
+		title="About"
+		description="About beligh-tools.github.io."
+		href="/about/"
+	/>
+</CardGrid>

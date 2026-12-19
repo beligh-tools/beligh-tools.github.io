@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://beligh-tools.github.io/sitemap-index.xml
